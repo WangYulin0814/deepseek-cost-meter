@@ -4,6 +4,14 @@
   "private": true,
   "type": "module",
   "description": "Shows the current Session's estimated DeepSeek spend beside the composer token meter, and hides it once the Session leaves a DeepSeek route.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WangYulin0814/deepseek-cost-meter.git"
+  },
+  "homepage": "https://github.com/WangYulin0814/deepseek-cost-meter#readme",
+  "bugs": {
+    "url": "https://github.com/WangYulin0814/deepseek-cost-meter/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
