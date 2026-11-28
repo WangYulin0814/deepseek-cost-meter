@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "DeepSeek 消耗金额",
+    "description": "在输入框下方的 token meter 旁显示本会话的 DeepSeek 估算消耗金额；会话切换到其他模型后不再显示。",
+    "detail": "docs/DETAIL.md"
+  },
+  "spend": "本会话 DeepSeek 消耗（估算）"
+}

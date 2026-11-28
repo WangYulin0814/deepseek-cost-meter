@@ -1,0 +1,53 @@
+- insert:
+    - id: deepseek-cost-meter
+      name: '@local/deepseek-cost-meter'
+      config:
+        currency: '¥'
+        providers:
+          - deepseek-official
+          - deepseek-account
+        # Peak hours are Beijing time, Monday-Friday, excluding `holidays`.
+        # Everything else is off-peak and billed at half of these rates.
+        utcOffsetMinutes: 480
+        peakWindows:
+          - [9, 12]
+          - [14, 18]
+        # Chinese statutory holidays, `YYYY-MM-DD`. Fill them in to stop billing
+        # official holidays at peak rates.
+        holidays: []
+        # Published rates, currency units per 1,000,000 tokens.
+        prices:
+          default:
+            peak:
+              cacheHitInput: 0.04
+              cacheMissInput: 2
+              cacheWriteInput: 2
+              output: 8
+            offPeak:
+              cacheHitInput: 0.02
+              cacheMissInput: 1
+              cacheWriteInput: 1
+              output: 4
+          models:
+            deepseek-flash:
+              peak:
+                cacheHitInput: 0.04
+                cacheMissInput: 2
+                cacheWriteInput: 2
+                output: 8
+              offPeak:
+                cacheHitInput: 0.02
+                cacheMissInput: 1
+                cacheWriteInput: 1
+                output: 4
+            deepseek-v4-pro:
+              peak:
+                cacheHitInput: 0.30
+                cacheMissInput: 9
+                cacheWriteInput: 9
+                output: 27
+              offPeak:
+                cacheHitInput: 0.15
+                cacheMissInput: 4.5
+                cacheWriteInput: 4.5
+                output: 13.5

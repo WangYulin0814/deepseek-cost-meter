@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "DeepSeek spend meter",
+    "description": "Shows this Session's estimated DeepSeek spend beside the composer token meter, and hides it once the Session switches to another model.",
+    "detail": "docs/DETAIL.md"
+  },
+  "spend": "This Session's DeepSeek spend (estimated)"
+}

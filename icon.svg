@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DeepSeek spend meter">
+  <defs>
+    <linearGradient id="dcm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6fb2"/>
+      <stop offset="1" stop-color="#0f3d66"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#dcm-bg)"/>
+  <path d="M20 17h24M20 25h24" stroke="#8fd0ff" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M32 19v9c0 5 5 8 9 8M32 19c0 5-5 8-9 8" stroke="#ffffff" stroke-width="3.4"
+        fill="none" stroke-linecap="round"/>
+  <path d="M32 36v17" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="47" cy="47" r="11" fill="#0d2b49" stroke="#7fe3c0" stroke-width="2.6"/>
+  <path d="M42 44h10M42 48h10" stroke="#7fe3c0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M47 43v8" stroke="#7fe3c0" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
